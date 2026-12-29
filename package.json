@@ -1,0 +1,12 @@
+
+{
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n API,ANGULAR -c green,cyan \"dotnet watch run --project API/API.csproj\" \"npm run start --prefix client -- --hmr\"",
+    "dev:api": "dotnet watch run --project API/API.csproj",
+    "dev:client": "npm run start --prefix client -- --hmr"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

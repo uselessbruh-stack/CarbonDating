@@ -40,6 +40,19 @@ packages/
 project.lock.json
 project.assets.json
 
+# Angular / Node
+node_modules/
+/client/dist/
+/client/.angular/
+/client/coverage/
+/client/out-tsc/
+/client/tmp/
+/client/bazel-out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
 # Test results
 TestResults/
 [Tt]est[Rr]esult*/
